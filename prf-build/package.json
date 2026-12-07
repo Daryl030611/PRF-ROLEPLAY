@@ -1,0 +1,10 @@
+{
+  "name": "prf-roleplay-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12.2" },
+  "scripts": { "dev": "netlify dev", "build": "echo 'PRF Roleplay static site and Netlify Functions ready'" },
+  "dependencies": { "@netlify/database": "^1.0.0" },
+  "devDependencies": { "netlify-cli": "^26.0.0" }
+}
